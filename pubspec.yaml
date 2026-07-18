@@ -1,0 +1,33 @@
+name: djib_dial
+description: >-
+  Declarative USSD dialing for Flutter (Android-only): compose a terminal
+  USSD code from an entry code + menu steps, send it as a single-shot
+  request, classify the operator's response, and fall back to an
+  assisted-manual overlay when no usable response comes back.
+version: 0.1.0
+homepage: https://github.com/libanxasan/djib-dial
+publish_to: none
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Floating guide shown over the system USSD dialog during manual entry
+  # (fallback when the single-shot request yields no usable response).
+  flutter_overlay_window: ^0.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.libanxasan.djib_dial
+        pluginClass: DjibDialPlugin
