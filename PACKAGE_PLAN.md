@@ -1,8 +1,9 @@
 # djib-dial — Package Creation Plan
 
-> **Status:** design/planning document. No package code exists yet. This file is the blueprint
-> for building `djib_dial` as a reusable Flutter plugin. The source app `ussd_dj` is **not**
-> modified by this plan.
+> **Status:** implemented — the package described here now lives in this repository (see the
+> [README](README.md) for usage). This file remains the blueprint and design record for
+> `djib_dial` as a reusable Flutter plugin. The source app `ussd_dj` is **not** modified by
+> this plan.
 
 ## 1. Purpose & goals
 
